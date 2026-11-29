@@ -64,7 +64,7 @@
             <div class="search_favorite"><input type="text" name="search_asset" placeholder="Search the asset..." autocomplete="off"></div>
             <div class="favorite_asset">
                 <?php
-                    $favorite_asset = "SELECT a.fav_id, a.ticker_id, b.ticker_name from favorites a, tickers b WHERE a.ticker_id = b.ticker_id ORDER BY b.ticker_name ASC";
+                    $favorite_asset = "SELECT a.fav_id, a.ticker_id, b.ticker_name from favorites a, tickers b WHERE a.ticker_id = b.ticker ORDER BY b.ticker_name ASC";
                      $result = mysqli_query($link, $get_providers) or die("MySQL ERROR: " . mysqli_error($link));
                             while ($row = mysqli_fetch_array($result)) {
                                 $ticker_name = $row['ticker_name'];
