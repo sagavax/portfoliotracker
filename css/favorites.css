@@ -1,0 +1,11 @@
+.favorites_wrapper {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+
+.search_favorite,.favorite_asset {
+    display: flex;
+    width: 100%;
+}
+
