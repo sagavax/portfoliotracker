@@ -54,6 +54,7 @@
                         <li><a href="<?= $base ?>news.php"><i class="fas fa-newspaper"></i> Novinky</a></li>
                         <li><a href="<?= $base ?>settings.php"><i class="fas fa-cogs"></i> Nastavenia</a></li>
                         <li><a href="<?= $base ?>notes.php"><i class="fas fa-sticky-note"></i> Poznámky</a></li>
+                        <li><a href="<?= $base ?>portfolio/favorites.php"><i class="fas fa-star"></i> Obľúbené</a></li>
                         <li><a href="<?= $base ?>logout.php"><i class="fas fa-sign-out-alt"></i> Odhlásiť sa</a></li>
                     </ul>
                 </nav>
