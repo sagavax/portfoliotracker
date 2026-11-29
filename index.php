@@ -41,6 +41,7 @@
                         <li><a href="<?= $base ?>providers.php"><i class="fas fa-building"></i> Poskytovatelia</a></li>
                          <li><a href="<?= $base ?>tickers.php"><i class="fas fa-tags"></i> Tickers</a></li>
                          <li><a href="<?= $base ?>notes.php"><i class="fas fa-sticky-note"></i> Poznámky</a></li>
+                        <li><a href="<?= $base ?>portfolio/favorites.php"><i class="fas fa-star"></i> Obľúbené</a></li>
                         <!-- <li><a href="<?= $base ?>influencers.php"><i class="fas fa-users"></i> Influencers</a></li>
                         <li><a href="ews.php"><i class="fas fa-newspaper"></i> Novinky</a></li>
                         <li><a href="<?= $base ?>settings.php"><i class="fas fa-cogs"></i> Nastavenia</a></li>
