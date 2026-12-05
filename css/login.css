@@ -82,6 +82,7 @@ main {
     align-items: center;
     color: white;
     font-weight: bold;
+    font-size: 20px;
     margin-top: 10px;
     background-color: #435B7C;
     border: 1px #d1d1d1 solid;
@@ -90,4 +91,14 @@ main {
     text-align: center;
     box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2), 0 5px 5px 0 rgba(0, 0, 0, 0.24);
     z-index: 100;
+}
+
+.success {
+    background-color: #4CAF50;
+    border: 1px #4CAF50 solid;
+}
+
+.error {
+    background-color: #f44336;
+    border: 1px #f44336 solid;
 }
