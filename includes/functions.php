@@ -168,7 +168,7 @@
 
     function GetCountIdeaComments($idea_id) {
         $data = GetBugbusterApiJson('endpoint=idea_comments_count&idea_id=' . (int)$idea_id);
-        return $data[0]['count'] ?? 0;
+        return (int)($data['count'] ?? $data[0]['count'] ?? 0);
     }
 
     function GetCountLogRecords() {
